@@ -1,0 +1,89 @@
+# Python bytecode and tooling caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+credentials.json
+credentials.yaml
+credentials.yml
+secrets.json
+secrets.yaml
+secrets.yml
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.ppk
+id_rsa
+id_ed25519
+
+# Jupyter checkpoints and backups
+.ipynb_checkpoints/
+*.ipynb.bak
+*.bak
+
+# Personal IDE settings
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs, caches, and temporary output
+*.log
+*.tmp
+*.temp
+logs/
+.cache/
+cache/
+temp/
+tmp/
+*.sqlite
+*.sqlite3
+*.db
+
+# Local CIC-IDS2017 source data and generated large datasets
+dataset/raw/
+dataset/processed/*.csv
+dataset/processed/feature_engineering/*_processed.csv.gz
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Keep tests/test_data CSV fixtures versionable; they are small and used by the UI.
+
+# Local Git backups and ACL files
+.git-backup-*/
+.git-acl-backup.xml
+
+# Local Git backups and ACL files
+.git-backup-*/
+.git-acl-backup.xml

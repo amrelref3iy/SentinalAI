@@ -1,0 +1,63 @@
+:root {
+  font-family: var(--font-ui);
+  line-height: 1.5;
+  color: #edf8ff;
+  background: #030914;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  font-kerning: normal;
+  font-variant-numeric: tabular-nums;
+  --font-ui: "Segoe UI", Tahoma, Arial, Helvetica, sans-serif;
+  --font-mono: "Cascadia Code", "Courier New", monospace;
+  --canvas: #030914;
+  --bg: #08111f;
+  --panel: #0b1c2e;
+  --raised: #102438;
+  --accent: #4bdcf5;
+  --focus: #78e3ff;
+  --border: #42677c;
+  --divider: #293b4d;
+  --ink: #edf8ff;
+  --secondary: #d6e5f0;
+  --muted: #a6bbc9;
+  --benign: #7ef7e8;
+  --malicious: #ff9d8f;
+  --purple: #b48cff;
+  --warning: #f0b45c;
+  --ease: cubic-bezier(.2,.7,.3,1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 360px;
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(ellipse at 76% 50%, #08243a 0%, #081523 42%, #08111f 75%, #060e1b 100%);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #4bdcf555;
+}

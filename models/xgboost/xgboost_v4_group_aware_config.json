@@ -1,0 +1,1200 @@
+{
+  "selected_candidate": "no_id84_sqrt8_400_d6",
+  "weighting": "sqrt_cap8",
+  "hyperparameters": {
+    "n_estimators": 400,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "min_child_weight": 3,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "gamma": 0.05,
+    "reg_alpha": 0.05,
+    "reg_lambda": 2.0
+  },
+  "feature_order": [
+    "Src Port",
+    "Dst Port",
+    "Protocol",
+    "Flow Duration",
+    "Total Fwd Packet",
+    "Total Bwd packets",
+    "Total Length of Fwd Packet",
+    "Total Length of Bwd Packet",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd RST Flags",
+    "Bwd RST Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Packet Length Min",
+    "Packet Length Max",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWR Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Fwd Segment Size Avg",
+    "Bwd Segment Size Avg",
+    "Fwd Bytes/Bulk Avg",
+    "Fwd Packet/Bulk Avg",
+    "Fwd Bulk Rate Avg",
+    "Bwd Bytes/Bulk Avg",
+    "Bwd Packet/Bulk Avg",
+    "Bwd Bulk Rate Avg",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "FWD Init Win Bytes",
+    "Bwd Init Win Bytes",
+    "Fwd Act Data Pkts",
+    "Fwd Seg Size Min",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min",
+    "ICMP Code",
+    "ICMP Type",
+    "Total TCP Flow Time"
+  ],
+  "all_input_features": [
+    "Src Port",
+    "Dst Port",
+    "Protocol",
+    "Flow Duration",
+    "Total Fwd Packet",
+    "Total Bwd packets",
+    "Total Length of Fwd Packet",
+    "Total Length of Bwd Packet",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd RST Flags",
+    "Bwd RST Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Packet Length Min",
+    "Packet Length Max",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWR Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Fwd Segment Size Avg",
+    "Bwd Segment Size Avg",
+    "Fwd Bytes/Bulk Avg",
+    "Fwd Packet/Bulk Avg",
+    "Fwd Bulk Rate Avg",
+    "Bwd Bytes/Bulk Avg",
+    "Bwd Packet/Bulk Avg",
+    "Bwd Bulk Rate Avg",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "FWD Init Win Bytes",
+    "Bwd Init Win Bytes",
+    "Fwd Act Data Pkts",
+    "Fwd Seg Size Min",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min",
+    "ICMP Code",
+    "ICMP Type",
+    "Total TCP Flow Time",
+    "Flow ID",
+    "Src IP",
+    "Dst IP",
+    "Timestamp"
+  ],
+  "grouping_columns": [
+    "Src IP",
+    "Dst IP",
+    "Src Port",
+    "Dst Port",
+    "Protocol"
+  ],
+  "selected_group_fold": 3,
+  "validation_fit_rows": 400000,
+  "validation_rows": 100000,
+  "fit_classes": 27,
+  "validation_supported_classes": 24,
+  "fold_preprocessing": "OrdinalEncoder fit on group-fit partition only; unseen validation categories=-1",
+  "refit_training_rows": 500000,
+  "refit_training_seconds": 497.03911170001084,
+  "all_experiments": [
+    {
+      "candidate": "all88_unweighted_200_d8",
+      "feature_count": 88,
+      "features": [
+        "Src Port",
+        "Dst Port",
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Bwd packets",
+        "Total Length of Fwd Packet",
+        "Total Length of Bwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Total",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Bwd URG Flags",
+        "Fwd RST Flags",
+        "Bwd RST Flags",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Packet/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Max",
+        "Idle Min",
+        "ICMP Code",
+        "ICMP Type",
+        "Total TCP Flow Time",
+        "Flow ID",
+        "Src IP",
+        "Dst IP",
+        "Timestamp"
+      ],
+      "weighting": "none",
+      "n_estimators": 200,
+      "max_depth": 8,
+      "learning_rate": 0.1,
+      "min_child_weight": 2,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "gamma": 0.0,
+      "reg_alpha": 0.0,
+      "reg_lambda": 1.0,
+      "best_iteration": 67,
+      "trees_used": 68,
+      "validation_macro_f1": 0.5925135421905731,
+      "validation_macro_recall": 0.6613536077598722,
+      "validation_accuracy": 0.93897,
+      "validation_rare_mean_recall_support_le_100": 0.488573918344614,
+      "validation_fit_seconds": 110.19000439999218,
+      "validation_classes": 24,
+      "validation_per_class": {
+        "0": {
+          "support": 75362,
+          "recall": 0.9955017117380112,
+          "f1": 0.9893316805570208
+        },
+        "1": {
+          "support": 35,
+          "recall": 0.9142857142857143,
+          "f1": 0.9552238805970149
+        },
+        "2": {
+          "support": 193,
+          "recall": 1.0,
+          "f1": 0.9948453608247423
+        },
+        "3": {
+          "support": 4531,
+          "recall": 0.03420878393290664,
+          "f1": 0.06615450277422108
+        },
+        "4": {
+          "support": 360,
+          "recall": 0.975,
+          "f1": 0.9777158774373259
+        },
+        "5": {
+          "support": 4,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "6": {
+          "support": 7547,
+          "recall": 0.9994699880747316,
+          "f1": 0.8776032577079698
+        },
+        "7": {
+          "support": 27,
+          "recall": 0.48148148148148145,
+          "f1": 0.65
+        },
+        "8": {
+          "support": 83,
+          "recall": 0.9879518072289156,
+          "f1": 0.7354260089686099
+        },
+        "9": {
+          "support": 160,
+          "recall": 0.98125,
+          "f1": 0.80306905370844
+        },
+        "10": {
+          "support": 184,
+          "recall": 0.9184782608695652,
+          "f1": 0.5504885993485342
+        },
+        "11": {
+          "support": 88,
+          "recall": 1.0,
+          "f1": 0.07139959432048681
+        },
+        "12": {
+          "support": 189,
+          "recall": 0.9947089947089947,
+          "f1": 0.9973474801061007
+        },
+        "13": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "14": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "15": {
+          "support": 2,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "16": {
+          "support": 2,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "17": {
+          "support": 3418,
+          "recall": 0.6234640140433002,
+          "f1": 0.7680663182555415
+        },
+        "18": {
+          "support": 7575,
+          "recall": 0.998943894389439,
+          "f1": 0.9993396724775488
+        },
+        "19": {
+          "support": 141,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "20": {
+          "support": 1,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "21": {
+          "support": 3,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "22": {
+          "support": 62,
+          "recall": 0.967741935483871,
+          "f1": 0.7843137254901961
+        },
+        "23": {
+          "support": 1,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "24": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "25": {
+          "support": 1,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "26": {
+          "support": 31,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "candidate": "all88_sqrt8_400_d6",
+      "feature_count": 88,
+      "features": [
+        "Src Port",
+        "Dst Port",
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Bwd packets",
+        "Total Length of Fwd Packet",
+        "Total Length of Bwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Total",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Bwd URG Flags",
+        "Fwd RST Flags",
+        "Bwd RST Flags",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Packet/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Max",
+        "Idle Min",
+        "ICMP Code",
+        "ICMP Type",
+        "Total TCP Flow Time",
+        "Flow ID",
+        "Src IP",
+        "Dst IP",
+        "Timestamp"
+      ],
+      "weighting": "sqrt_cap8",
+      "n_estimators": 400,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "min_child_weight": 3,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "gamma": 0.05,
+      "reg_alpha": 0.05,
+      "reg_lambda": 2.0,
+      "best_iteration": 110,
+      "trees_used": 111,
+      "validation_macro_f1": 0.6899407054107783,
+      "validation_macro_recall": 0.7342474015398591,
+      "validation_accuracy": 0.92507,
+      "validation_rare_mean_recall_support_le_100": 0.6531284045372658,
+      "validation_fit_seconds": 165.49072850000812,
+      "validation_classes": 24,
+      "validation_per_class": {
+        "0": {
+          "support": 75362,
+          "recall": 0.9996815371141955,
+          "f1": 0.9802679088407316
+        },
+        "1": {
+          "support": 35,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "2": {
+          "support": 193,
+          "recall": 1.0,
+          "f1": 0.9948453608247423
+        },
+        "3": {
+          "support": 4531,
+          "recall": 0.03420878393290664,
+          "f1": 0.06615450277422108
+        },
+        "4": {
+          "support": 360,
+          "recall": 0.9944444444444445,
+          "f1": 0.9944444444444445
+        },
+        "5": {
+          "support": 4,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "6": {
+          "support": 7547,
+          "recall": 1.0,
+          "f1": 0.7752837844778879
+        },
+        "7": {
+          "support": 27,
+          "recall": 0.14814814814814814,
+          "f1": 0.25806451612903225
+        },
+        "8": {
+          "support": 83,
+          "recall": 0.963855421686747,
+          "f1": 0.8839779005524862
+        },
+        "9": {
+          "support": 160,
+          "recall": 0.98125,
+          "f1": 0.9127906976744186
+        },
+        "10": {
+          "support": 184,
+          "recall": 1.0,
+          "f1": 0.9945945945945946
+        },
+        "11": {
+          "support": 88,
+          "recall": 0.9431818181818182,
+          "f1": 0.9540229885057471
+        },
+        "12": {
+          "support": 189,
+          "recall": 1.0,
+          "f1": 0.9973614775725593
+        },
+        "13": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "14": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "15": {
+          "support": 2,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "16": {
+          "support": 2,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "17": {
+          "support": 3418,
+          "recall": 0.12551199531889995,
+          "f1": 0.22303093319469716
+        },
+        "18": {
+          "support": 7575,
+          "recall": 0.9961716171617162,
+          "f1": 0.9979501421675594
+        },
+        "19": {
+          "support": 141,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "20": {
+          "support": 1,
+          "recall": 1.0,
+          "f1": 0.09090909090909091
+        },
+        "21": {
+          "support": 3,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "22": {
+          "support": 62,
+          "recall": 0.9354838709677419,
+          "f1": 0.7682119205298014
+        },
+        "23": {
+          "support": 1,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "24": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "25": {
+          "support": 1,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "26": {
+          "support": 31,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "candidate": "all88_balanced4_200_d4",
+      "feature_count": 88,
+      "features": [
+        "Src Port",
+        "Dst Port",
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Bwd packets",
+        "Total Length of Fwd Packet",
+        "Total Length of Bwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Total",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Bwd URG Flags",
+        "Fwd RST Flags",
+        "Bwd RST Flags",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Packet/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Max",
+        "Idle Min",
+        "ICMP Code",
+        "ICMP Type",
+        "Total TCP Flow Time",
+        "Flow ID",
+        "Src IP",
+        "Dst IP",
+        "Timestamp"
+      ],
+      "weighting": "balanced_cap4",
+      "n_estimators": 200,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "min_child_weight": 5,
+      "subsample": 0.85,
+      "colsample_bytree": 0.9,
+      "gamma": 0.1,
+      "reg_alpha": 0.1,
+      "reg_lambda": 5.0,
+      "best_iteration": 121,
+      "trees_used": 122,
+      "validation_macro_f1": 0.6989781351569238,
+      "validation_macro_recall": 0.7384014290624873,
+      "validation_accuracy": 0.95229,
+      "validation_rare_mean_recall_support_le_100": 0.6004466395546847,
+      "validation_fit_seconds": 163.61310199998843,
+      "validation_classes": 24,
+      "validation_per_class": {
+        "0": {
+          "support": 75362,
+          "recall": 0.9997346142618295,
+          "f1": 0.9731091134531928
+        },
+        "1": {
+          "support": 35,
+          "recall": 1.0,
+          "f1": 0.9722222222222222
+        },
+        "2": {
+          "support": 193,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "3": {
+          "support": 4531,
+          "recall": 0.03420878393290664,
+          "f1": 0.06615450277422108
+        },
+        "4": {
+          "support": 360,
+          "recall": 0.9944444444444445,
+          "f1": 0.9916897506925207
+        },
+        "5": {
+          "support": 4,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "6": {
+          "support": 7547,
+          "recall": 0.9996024910560488,
+          "f1": 0.9657556167189401
+        },
+        "7": {
+          "support": 27,
+          "recall": 0.4444444444444444,
+          "f1": 0.6153846153846154
+        },
+        "8": {
+          "support": 83,
+          "recall": 0.927710843373494,
+          "f1": 0.9506172839506173
+        },
+        "9": {
+          "support": 160,
+          "recall": 0.98125,
+          "f1": 0.9317507418397626
+        },
+        "10": {
+          "support": 184,
+          "recall": 0.9945652173913043,
+          "f1": 0.976
+        },
+        "11": {
+          "support": 88,
+          "recall": 0.9659090909090909,
+          "f1": 0.9042553191489362
+        },
+        "12": {
+          "support": 189,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "13": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "14": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "15": {
+          "support": 2,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "16": {
+          "support": 2,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "17": {
+          "support": 3418,
+          "recall": 0.9128145114101814,
+          "f1": 0.9542743538767395
+        },
+        "18": {
+          "support": 7575,
+          "recall": 0.9992079207920792,
+          "f1": 0.9994718077380167
+        },
+        "19": {
+          "support": 141,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "20": {
+          "support": 1,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "21": {
+          "support": 3,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "22": {
+          "support": 62,
+          "recall": 0.967741935483871,
+          "f1": 0.7843137254901961
+        },
+        "23": {
+          "support": 1,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "24": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "25": {
+          "support": 1,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "26": {
+          "support": 31,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      }
+    },
+    {
+      "candidate": "no_id84_sqrt8_400_d6",
+      "feature_count": 84,
+      "features": [
+        "Src Port",
+        "Dst Port",
+        "Protocol",
+        "Flow Duration",
+        "Total Fwd Packet",
+        "Total Bwd packets",
+        "Total Length of Fwd Packet",
+        "Total Length of Bwd Packet",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Flow Bytes/s",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Total",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd PSH Flags",
+        "Bwd PSH Flags",
+        "Fwd URG Flags",
+        "Bwd URG Flags",
+        "Fwd RST Flags",
+        "Bwd RST Flags",
+        "Fwd Header Length",
+        "Bwd Header Length",
+        "Fwd Packets/s",
+        "Bwd Packets/s",
+        "Packet Length Min",
+        "Packet Length Max",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "FIN Flag Count",
+        "SYN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count",
+        "ACK Flag Count",
+        "URG Flag Count",
+        "CWR Flag Count",
+        "ECE Flag Count",
+        "Down/Up Ratio",
+        "Average Packet Size",
+        "Fwd Segment Size Avg",
+        "Bwd Segment Size Avg",
+        "Fwd Bytes/Bulk Avg",
+        "Fwd Packet/Bulk Avg",
+        "Fwd Bulk Rate Avg",
+        "Bwd Bytes/Bulk Avg",
+        "Bwd Packet/Bulk Avg",
+        "Bwd Bulk Rate Avg",
+        "Subflow Fwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Bwd Bytes",
+        "FWD Init Win Bytes",
+        "Bwd Init Win Bytes",
+        "Fwd Act Data Pkts",
+        "Fwd Seg Size Min",
+        "Active Mean",
+        "Active Std",
+        "Active Max",
+        "Active Min",
+        "Idle Mean",
+        "Idle Std",
+        "Idle Max",
+        "Idle Min",
+        "ICMP Code",
+        "ICMP Type",
+        "Total TCP Flow Time"
+      ],
+      "weighting": "sqrt_cap8",
+      "n_estimators": 400,
+      "max_depth": 6,
+      "learning_rate": 0.05,
+      "min_child_weight": 3,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "gamma": 0.05,
+      "reg_alpha": 0.05,
+      "reg_lambda": 2.0,
+      "best_iteration": 399,
+      "trees_used": 400,
+      "validation_macro_f1": 0.8788068835857702,
+      "validation_macro_recall": 0.8721385526262142,
+      "validation_accuracy": 0.99903,
+      "validation_rare_mean_recall_support_le_100": 0.7658225955932914,
+      "validation_fit_seconds": 377.82890550000593,
+      "validation_classes": 24,
+      "validation_per_class": {
+        "0": {
+          "support": 75362,
+          "recall": 0.9999071149916403,
+          "f1": 0.999893847113305
+        },
+        "1": {
+          "support": 35,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "2": {
+          "support": 193,
+          "recall": 1.0,
+          "f1": 0.9974160206718347
+        },
+        "3": {
+          "support": 4531,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "4": {
+          "support": 360,
+          "recall": 1.0,
+          "f1": 0.9986130374479889
+        },
+        "5": {
+          "support": 4,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "6": {
+          "support": 7547,
+          "recall": 0.9996024910560488,
+          "f1": 0.9998012060168312
+        },
+        "7": {
+          "support": 27,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "8": {
+          "support": 83,
+          "recall": 0.9879518072289156,
+          "f1": 0.9939393939393939
+        },
+        "9": {
+          "support": 160,
+          "recall": 0.9875,
+          "f1": 0.9875
+        },
+        "10": {
+          "support": 184,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "11": {
+          "support": 88,
+          "recall": 1.0,
+          "f1": 0.9832402234636871
+        },
+        "12": {
+          "support": 189,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "13": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "14": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "15": {
+          "support": 2,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "16": {
+          "support": 2,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "17": {
+          "support": 3418,
+          "recall": 0.9929783499122293,
+          "f1": 0.991672753834916
+        },
+        "18": {
+          "support": 7575,
+          "recall": 0.9956435643564356,
+          "f1": 0.9960380348652932
+        },
+        "19": {
+          "support": 141,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "20": {
+          "support": 1,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "21": {
+          "support": 3,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "22": {
+          "support": 62,
+          "recall": 0.7903225806451613,
+          "f1": 0.8099173553719008
+        },
+        "23": {
+          "support": 1,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "24": {
+          "support": 0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "25": {
+          "support": 1,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "26": {
+          "support": 31,
+          "recall": 0.6774193548387096,
+          "f1": 0.6666666666666666
+        }
+      }
+    }
+  ]
+}

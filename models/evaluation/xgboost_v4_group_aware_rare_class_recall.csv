@@ -1,0 +1,11 @@
+Class,Support,Original XGBoost,Random Forest,XGBoost V2,XGBoost V3,XGBoost V4
+DoS GoldenEye - Attempted,16,1.0,1.0,0.0,1.0,0.9375
+FTP-Patator - Attempted,2,1.0,1.0,0.0,1.0,1.0
+Heartbleed,2,0.0,0.5,0.0,0.0,1.0
+Infiltration,7,0.0,0.0,0.0,0.0,0.0
+Infiltration - Attempted,9,0.8888888888888888,0.8888888888888888,0.5555555555555556,0.8888888888888888,0.8888888888888888
+SSH-Patator - Attempted,5,0.8,0.8,0.0,1.0,1.0
+Web Attack - Brute Force,15,1.0,1.0,0.9333333333333333,1.0,1.0
+Web Attack - SQL Injection,3,0.0,0.0,0.0,0.6666666666666666,0.3333333333333333
+Web Attack - SQL Injection - Attempted,1,1.0,0.0,0.0,0.0,0.0
+Web Attack - XSS,4,0.75,1.0,0.75,1.0,1.0

@@ -1,0 +1,12 @@
+{
+  "test_rows": 419996,
+  "number_of_features": 88,
+  "number_of_classes": 27,
+  "models_evaluated": [
+    "Decision Tree",
+    "Random Forest",
+    "XGBoost"
+  ],
+  "best_model_by_macro_f1": "Random Forest",
+  "best_macro_f1": 0.8149602284858333
+}

@@ -1,0 +1,10 @@
+{
+  "records_tested": 100,
+  "features_used": 88,
+  "models_tested": [
+    "Decision Tree",
+    "Random Forest",
+    "XGBoost"
+  ],
+  "results_file": "F:\\SentinelAI_V2\\models\\prediction_results\\prediction_test_results.csv"
+}
